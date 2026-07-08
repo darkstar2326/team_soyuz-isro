@@ -1,0 +1,6 @@
+field_id,crop_type,season,survey_date
+FLD_001,Wheat,Rabi,2025-11-15
+FLD_002,Rice,Kharif,2025-07-20
+FLD_003,Cotton,Kharif,2025-07-22
+FLD_004,Maize,Kharif,2025-07-18
+FLD_005,Sugarcane,Kharif,2025-06-10
